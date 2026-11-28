@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>functions</title>
+</head>
+<body>
+    <h2>Square of a Number</h2>
+
+<input type="number" id="num" placeholder="Enter a number">
+
+<button onclick="square()">Find Square</button>
+
+<p id="result"></p>
+
+<script>
+    function square() {
+        let n = Number(document.getElementById("num").value);
+
+        let result = n * n;
+
+        document.getElementById("result").innerHTML = result;
+    }
+</script>
+    
+</body>
+</html>

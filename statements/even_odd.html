@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>statements</title>
+</head>
+<body>
+    <h1>EVEN OR ODD</h1>
+    <INPUT TYPE="number" id="num" placeholder="enter the number">
+        <button onclick="check()">click</button>
+        <p id="result"></p>
+    <script>
+        function check(){
+            let num=document.getElementById("num").value;
+            if (num%2==0){
+                document.getElementById("result").innerHTML="THE NUMBER IS EVEN";
+            }
+            else{
+                document.getElementById("result").innerHTML="THE NUMBER IS ODD";
+            }
+        }
+    </script>
+</body>
+</html>

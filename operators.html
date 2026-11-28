@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Operators</title>
+</head>
+<body>
+    <h2>JavaScript Operators</h2>
+    <pre id="demo"></pre>
+
+    <script>
+        let a = 10;
+        let b = 3;
+        let output = "";
+
+        // 1. Arithmetic Operators
+        output += "1. Arithmetic Operators\n";
+        output += (a + b) + "\n";
+        output += (a - b) + "\n";
+        output += (a * b) + "\n";
+        output += (a / b) + "\n";
+        output += (a % b) + "\n";
+        output += (a ** b) + "\n";
+
+        // 2. Assignment Operators
+        output += "\n2. Assignment Operators\n";
+        let x = 10;
+        x += 5;
+        output += x + "\n";
+        x -= 3;
+        output += x + "\n";
+        x *= 2;
+        output += x + "\n";
+        x /= 4;
+        output += x + "\n";
+        x %= 3;
+        output += x + "\n";
+
+        // 3. Comparison Operators
+        output += "\n3. Comparison Operators\n";
+        output += (a == "10") + "\n";
+        output += (a === "10") + "\n";
+        output += (a != b) + "\n";
+        output += (a !== "10") + "\n";
+        output += (a > b) + "\n";
+        output += (a < b) + "\n";
+        output += (a >= 10) + "\n";
+        output += (b <= 3) + "\n";
+
+        // 4. Logical Operators
+        output += "\n4. Logical Operators\n";
+        output += (a > 5 && b < 5) + "\n";
+        output += (a < 5 || b < 5) + "\n";
+        output += (!(a > b)) + "\n";
+
+        // 5. Increment and Decrement
+        output += "\n5. Increment and Decrement\n";
+        let n = 5;
+        output += (++n) + "\n";
+        output += (n++) + "\n";
+        output += n + "\n";
+        output += (--n) + "\n";
+        output += (n--) + "\n";
+        output += n + "\n";
+
+        // 6. Ternary Operator
+        output += "\n6. Ternary Operator\n";
+        output += (a > b ? "A is bigger" : "B is bigger") + "\n";
+
+        // 7. Type Operators
+        output += "\n7. Type Operators\n";
+        output += (typeof "Hello") + "\n";
+        output += (typeof 100) + "\n";
+        output += (typeof true) + "\n";
+        output += (typeof undefined) + "\n";
+        let arr = [1, 2, 3];
+        output += (arr instanceof Array) + "\n";
+
+        // 8. Bitwise Operators
+        output += "\n8. Bitwise Operators\n";
+        output += (5 & 3) + "\n";
+        output += (5 | 3) + "\n";
+        output += (5 ^ 3) + "\n";
+        output += (~5) + "\n";
+        output += (5 << 1) + "\n";
+        output += (5 >> 1) + "\n";
+        output += (5 >>> 1) + "\n";
+
+        // 9. String Operator
+        output += "\n9. String Operator\n";
+        output += ("Hello " + "JavaScript") + "\n";
+
+        // 10. Nullish Coalescing Operator
+        output += "\n10. Nullish Coalescing\n";
+        let name = null;
+        output += (name ?? "Guest") + "\n";
+
+        // 11. Optional Chaining Operator
+        output += "\n11. Optional Chaining\n";
+        let student = {};
+        output += (student.address?.city) + "\n";
+
+        document.getElementById("demo").textContent = output;
+    </script>
+</body>
+</html>

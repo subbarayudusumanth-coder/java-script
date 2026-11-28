@@ -1,0 +1,1 @@
+document.getElementById("demo").innerText="this is a external js";

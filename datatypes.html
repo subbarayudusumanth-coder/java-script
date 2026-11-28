@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>js data types</title>
+    </head>
+    <body>
+        <h2>js data types</h2>
+        <p id="demo"></p>
+        <script>
+            let a="sumanth";
+            let b=10;
+            let boolean=true;
+            let x_undefined;
+            let y=null;
+            // bigInt
+            let id=123456789987456123n;
+            let marks=[80,70,10];
+            // objects
+            let students={
+                name:"sumanth",
+                age:21
+            };
+            // 10. Function
+            function add(a, b) {
+                return a + b;
+            }
+            document.getElementById("demo").innerHTML =
+            "Name: " + a + "<br>" +
+            "Age: " + b+ "<br>" +
+            "Student: " + boolean + "<br>" +
+            "Undefined: " + x_undefined + "<br>" +
+            "Null: " + y + "<br>" +
+            "BigInt: " + id + "<br>" +
+            "Array: " + marks + "<br>" +
+            "Object name: " + students.name + "<br>" +
+            "Function result: " + add(10, 20) + "<br>" +
+            "Symbol type: " + typeof id;
+
+        </script>
+        
+    </body>
+</html>
